@@ -72,9 +72,11 @@ cd build
 cd ~/opencv/opencv_contrib-3.2.0/modules/freetype
 sudo vim CMakeLists.txt
 
-on line 22 of opencv-freetype CMakefile, 
-Change ${freetype2_LIBRARIES} ${harfbuzz_LIBRARIES} 
-to ${FREETYPE_LIBRARIES} ${HARFBUZZ_LIBRARIES}
+On line 22 of opencv-freetype CMakefile, 
+Change 
+${freetype2_LIBRARIES} ${harfbuzz_LIBRARIES} 
+to 
+${FREETYPE_LIBRARIES} ${HARFBUZZ_LIBRARIES}
 
 cd ~/opencv/opencv-3.2.0/build
 
