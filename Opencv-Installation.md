@@ -127,7 +127,7 @@ cmake \
 ../
 
 ```
-Configuration이 끝난 후, Python 2.7이 잘 Configuration 되었는지 확인 한다.
+위에서 Configuration이 끝난 후, Python 2.7이 잘 Configuration 되었는지 확인 한다.
 
 ```python
 sudo make -j $(($(nproc) + 1))
