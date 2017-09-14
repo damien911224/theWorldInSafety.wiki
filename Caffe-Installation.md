@@ -1,5 +1,8 @@
+<strong>Terminal에 입력</strong>
+```python
 export $tsn-root='~/theWorldInSafety/temporal-segment-networks'
 cd $tsn-root
+```
 
 <strong>Install Caffe dependencies</strong>
 ```python
