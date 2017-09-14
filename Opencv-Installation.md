@@ -1,14 +1,14 @@
 ### 기본 세팅
 참조 사이트
 
-```python
+```java
   Opencv
   https://yunsangq.github.io/articles/2017-02/opencv-install
   http://webnautes.tistory.com/1030
   https://www.learnopencv.com/install-opencv3-on-ubuntu/
 
 ```
-<strong>Vim 설치 & 시스템 업데이트 </strong>
+<strong>vim 설치 & 시스템 업데이트 </strong>
 
 ```python
 sudo apt-get install vim
@@ -34,8 +34,9 @@ sudo apt-get install -y libatlas-base-dev
 sudo apt-get install -y --no-install-recommends libboost-all-dev
 sudo apt-get install -y libgflags-dev libgoogle-glog-dev liblmdb-dev
 ```
-```python
 <strong>Python general</strong>
+
+```python
 sudo apt-get install -y python-pip
 ```
 
