@@ -21,8 +21,10 @@ sudo vim /etc/apt/source.lists
 sudo apt-get update
 sudo apt-get upgrade
 ```
+
 <strong># 기본 패키지 설치</strong>
 중복 존재, 알아서 시스템이 스킵해주므로 상관 없다
+
 ```python
 sudo apt-get remove x264 libx264-dev
 
@@ -31,11 +33,14 @@ sudo apt-get install -y libprotobuf-dev libleveldb-dev libsnappy-dev libhdf5-ser
 sudo apt-get install -y libatlas-base-dev 
 sudo apt-get install -y --no-install-recommends libboost-all-dev
 sudo apt-get install -y libgflags-dev libgoogle-glog-dev liblmdb-dev
-
+```
+```python
 <strong>Python general</strong>
 sudo apt-get install -y python-pip
+```
 
 <strong>Python 2.7 development files</strong>
+```python
 sudo apt-get install -y python-dev
 sudo apt-get install -y python-numpy python-scipy
 sudo apt-get install libjpeg-dev libtiff5-dev libjasper-dev libpng12-dev
@@ -66,7 +71,9 @@ sudo apt-get install python-dev python-pip python3-dev python3-pip
 sudo -H pip2 install -U pip numpy
 sudo -H pip3 install -U pip numpy
 ```
+
 <strong>Opencv installation</strong>
+
 ```python
 cd ~
 git clone https://github.com/opencv/opencv.git
@@ -135,5 +142,6 @@ sudo apt-get upgrade
 
 <strong>python 실행 후, import가 되는지 확인한다.</strong>
 ```python
-import cv2
+>>>import cv2
+>>>
 ```
