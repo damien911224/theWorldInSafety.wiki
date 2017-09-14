@@ -1,16 +1,16 @@
 ### 기본 세팅
 참조 사이트
 
-```java
+```python
   Opencv
   https://yunsangq.github.io/articles/2017-02/opencv-install
   http://webnautes.tistory.com/1030
   https://www.learnopencv.com/install-opencv3-on-ubuntu/
 
 ```
-<strong>Vim installation & System update </strong>
+<strong>Vim 설치 & 시스템 업데이트 </strong>
 
-```java
+```python
 sudo apt-get install vim
 sudo vim /etc/apt/source.lists
 페러럴즈의 경우
@@ -120,9 +120,20 @@ cmake \
 
 ```
 Configuration이 끝난 후, Python 2.7이 잘 Configuration 되었는지 확인 한다.
-잘 안되어 있을 경우 아래의 것들을 cmake 설정에 추가한다.
+
+<strong></strong>
 ```python
--DPYTHON_INCLUDE_DIR=/usr/include/python2.7 \
--DPYTHON_INCLUDE_DIR2=/usr/include/x86_64-linux-gnu/python2.7 \
--DPYTHON2_NUMPY_INCLUDE_DIRS=/usr/local/lib/python2.7/dist-packages/numpy/core/include/
+sudo make -j $(($(nproc) + 1))
+sudo make install
+
+sudo sh -c 'echo "/usr/local/lib" >> /etc/ld.so.conf.d/opencv.conf'
+sudo ldconfig
+sudo apt-get install -f
+sudo apt-get update
+sudo apt-get upgrade
+```
+
+<strong>python 실행 후, import가 되는지 확인한다.</strong>
+```python
+import cv2
 ```
