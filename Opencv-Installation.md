@@ -127,12 +127,11 @@ cmake \
 ../
 
 ```
-# Configuration이 끝난 후, Python 2.7이 잘 Configuration 되었는지 확인 한다.
+Configuration이 끝난 후, Python 2.7이 잘 Configuration 되었는지 확인 한다.
 
 ```python
 sudo make -j $(($(nproc) + 1))
 sudo make install
-
 sudo sh -c 'echo "/usr/local/lib" >> /etc/ld.so.conf.d/opencv.conf'
 sudo ldconfig
 sudo apt-get install -f
