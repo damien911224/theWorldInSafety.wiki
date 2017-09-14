@@ -7,13 +7,14 @@ sudo apt-get -qq install libprotobuf-dev libleveldb-dev libsnappy-dev libhdf5-se
 sudo apt-get -qq install --no-install-recommends libboost1.55-all-dev
 sudo apt-get -qq install libgflags-dev libgoogle-glog-dev liblmdb-dev
 ```
-<strong>Install Dense_Flow dependencies</strong>
+<strong>Install dense_flow dependencies</strong>
 ```python
 sudo apt-get -qq install libzip-dev
 ```
 <strong>Install common dependencies: OpenCV
-# adpated from OpenCV.sh
+adpated from OpenCV.sh
 version="2.4.13"
+
 ```python
 echo "Building OpenCV" $version
 [[ -d 3rd-party ]] || mkdir 3rd-party/
