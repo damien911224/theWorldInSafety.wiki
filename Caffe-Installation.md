@@ -1,14 +1,6 @@
-<strong>terminal에 입력</strong>
-```python
-export TSN-ROOT=~/theWorldInSafety/temporal-segment-networks
-cd $TSN-ROOT
-```
-
 <strong>Install Caffe dependencies</strong>
 ```python
-sudo apt-get -qq install libprotobuf-dev libleveldb-dev libsnappy-dev libhdf5-serial-dev protobuf-compiler libatlas-base-dev
-sudo apt-get -qq install --no-install-recommends libboost1.55-all-dev
-sudo apt-get -qq install libgflags-dev libgoogle-glog-dev liblmdb-dev
+sudo apt-get -qq install -y libprotobuf-dev libleveldb-dev libsnappy-dev libhdf5-serial-dev protobuf-compiler libatlas-base-dev --no-install-recommends libboost1.55-all-dev libgflags-dev libgoogle-glog-dev liblmdb-dev
 ```
 <strong>Install dense_flow dependencies</strong>
 ```python
