@@ -16,7 +16,7 @@ sudo vim /etc/apt/source.lists
 페러럴즈의 경우
 %s/us.archive.ubuntu.com/ftp.daumkakao.com/g
 듀얼 부팅의 경우
-%s/kr.archive.ubuntu.com/ftp.daumkakao.com/g
+%s/kr.archive.ubuntu.com/ftp.daumkakao.com/g 
 
 sudo apt-get update
 sudo apt-get upgrade
