@@ -12,7 +12,7 @@
 
 ```python
 sudo apt-get install vim
-sudo vim /etc/apt/source.lists
+sudo vim /etc/apt/sources.list
 페러럴즈의 경우
 %s/us.archive.ubuntu.com/ftp.daumkakao.com/g
 듀얼 부팅의 경우
