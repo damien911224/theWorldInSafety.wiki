@@ -1,6 +1,6 @@
 ### 기본 세팅
 
-참조 사이트
+<strong>참조 사이트</strong>
 * https://yunsangq.github.io/articles/2017-02/opencv-install
 * https://webnautes.tistory.com/1030
 * https://www.learnopencv.com/install-opencv3-on-ubuntu
@@ -19,7 +19,7 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 
-<strong># 기본 패키지 설치</strong>
+<strong>기본 패키지 설치</strong>
 중복 존재, 알아서 시스템이 스킵해주므로 상관 없다
 
 ```python
