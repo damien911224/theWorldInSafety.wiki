@@ -4,8 +4,10 @@
 
   Opencv
   https://yunsangq.github.io/articles/2017-02/opencv-install
-  http://webnautes.tistory.com/1030
-  https://www.learnopencv.com/install-opencv3-on-ubuntu/
+
+  https://webnautes.tistory.com/1030
+
+  https://www.learnopencv.com/install-opencv3-on-ubuntu
 
 <strong>vim 설치 & 시스템 업데이트 </strong>
 
