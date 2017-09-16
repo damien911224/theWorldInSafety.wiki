@@ -1,8 +1,6 @@
 ### 기본 세팅
+
 참조 사이트
-
-
-  Opencv
 * https://yunsangq.github.io/articles/2017-02/opencv-install
 * https://webnautes.tistory.com/1030
 * https://www.learnopencv.com/install-opencv3-on-ubuntu
