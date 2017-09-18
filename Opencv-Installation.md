@@ -45,16 +45,10 @@ sudo -H pip3 install -U pip numpy
 <strong>Opencv installation</strong>
 
 ```python
-cd ~
-git clone https://github.com/opencv/opencv.git
-git clone https://github.com/opencv/opencv_contrib.git
-cd opencv
-mkdir build
-cd build
 
 mkdir opencv
 cd opencv
-wget -O opencv.zip https://github.com/Itseez/opencv/archive/3.2.0.zip
+wget -O opencv-3.2.0.zip https://github.com/Itseez/opencv/archive/3.2.0.zip
 unzip opencv.zip
 wget -O opencv_contrib.zip https://github.com/Itseez/opencv_contrib/archive/3.2.0.zip
 unzip opencv_contrib.zip
