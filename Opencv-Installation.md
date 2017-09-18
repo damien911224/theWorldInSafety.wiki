@@ -60,7 +60,7 @@ cd build
 
 <strong>Setting for FREETYPE</strong>
 ```python
-cd ~/opencv/opencv_contrib-3.2.0/modules/freetype
+cd ~/opencv_contrib-3.2.0/modules/freetype
 sudo vim CMakeLists.txt
 
 On line 22 of opencv-freetype CMakefile, 
@@ -69,7 +69,7 @@ ${freetype2_LIBRARIES} ${harfbuzz_LIBRARIES}
 to 
 ${FREETYPE_LIBRARIES} ${HARFBUZZ_LIBRARIES}
 
-cd ~/opencv/opencv-3.2.0/build
+cd ~/opencv-3.2.0/build
 
 cmake \
 -D CMAKE_BUILD_TYPE=Release \
