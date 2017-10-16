@@ -19,6 +19,7 @@ sudo apt-get install jenkins
 ```
 
 <strong>Port 8080으로 접속 (127.0.0.1:8080) </strong>
+
 <strong> Unlock Jenkins 화면 확인 후 다음 명령어로 pwd 확인</strong>
 ```python
 sudo cat /var/lib/jenkins/secrets/initialAdminPassword
