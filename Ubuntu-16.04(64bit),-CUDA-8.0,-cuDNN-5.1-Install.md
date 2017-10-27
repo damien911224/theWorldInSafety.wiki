@@ -1,3 +1,4 @@
+<strong>출처 : https://yunsangq.github.io/articles/2017-02/Ubuntu-16.04(64bit),-CUDA-8.0,-cuDNN-5.1-Install</strong>
 <strong>Package Update</strong>
 ```python
 sudo apt-get update
@@ -80,7 +81,8 @@ Cuda compilation tools, release 8.0, V8.0.44
 
 <strong>마지막으로 cuDNN 5.1을 설치한다.</strong>
 
-https://developer.nvidia.com/rdp/cudnn-download 에서 cuDNN v5.1과 CUDA 8.0에 해당하는 버튼을 누르고
+https://developer.nvidia.com/rdp/cudnn-download 에서 
+cuDNN v5.1과 CUDA 8.0에 해당하는 버튼을 누르고
 cuDNN v5.1 Library for Linux를 클릭해 다운받는다.
 
 ```python
