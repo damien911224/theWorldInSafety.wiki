@@ -1,4 +1,5 @@
-참고 : https://yunsangq.github.io/articles/2017-02/Ubuntu-16.04(64bit),-CUDA-8.0,-cuDNN-5.1-Install
+참조 사이트
+* https://yunsangq.github.io/articles/2017-02/Ubuntu-16.04(64bit),-CUDA-8.0,-cuDNN-5.1-Install
 
 <strong>Package Update</strong>
 ```python
