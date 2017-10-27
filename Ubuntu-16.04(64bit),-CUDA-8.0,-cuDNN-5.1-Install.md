@@ -11,10 +11,11 @@ sudo apt-get update
 ```
 
 <strong>완료되면 왼쪽 탭 메뉴에 톱니바퀴 모양의 아이콘으로 되어있는 System Settings에 들어가서 
-Software & Updates -> Additional Drivers 탭으로 이동한다.
-CUDA 8.0은 최소 367.4x 이상의 드라이버가 필요하다.
+Software & Updates -> Additional Drivers 탭으로 이동한다.</strong>
+
+<strong>CUDA 8.0은 최소 367.4x 이상의 드라이버가 필요하다.
 스크롤을 내려보면 Using Processor microcode firmware for intel CPUs from intel-microcode(proprietary)라는 선택지가 있다.
-같이 선택한 후 Apply Changes 버튼을 클릭해 설치한다. 설치가 끝나면 재부팅을 한다.
+같이 선택한 후 Apply Changes 버튼을 클릭해 설치한다. 설치가 끝나면 재부팅을 한다.</strong>
 
 재부팅이 완료되고 터미널에서
 ```python
@@ -75,7 +76,7 @@ Cuda compilation tools, release 8.0, V8.0.44
 ```
 
 <strong>마지막으로 cuDNN 5.1을 설치한다.
-https://developer.nvidia.com/rdp/cudnn-download에서 cuDNN v5.1과 CUDA 8.0에 해당하는 버튼을 누르고
+https://developer.nvidia.com/rdp/cudnn-download 에서 cuDNN v5.1과 CUDA 8.0에 해당하는 버튼을 누르고
 cuDNN v5.1 Library for Linux를 클릭해 다운받는다.</strong>
 
 ```python
