@@ -16,7 +16,8 @@ CUDA 8.0은 최소 367.4x 이상의 드라이버가 필요하다. 나는 375로 
 같이 선택한 후 Apply Changes 버튼을 클릭해 설치한다. 설치가 끝나면 reboot을 해준다.
 
 재부팅이 완료되고 터미널에서
-```pythonnvidia-settings
+```python
+nvidia-settings
 ```
 <strong>를 입력하면 NVIDIA X Server Settings가 실행된다. 이러면 드라이버 설치가 완료된 것이다.
 
