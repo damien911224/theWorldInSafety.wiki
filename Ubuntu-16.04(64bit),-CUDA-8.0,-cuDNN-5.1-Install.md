@@ -51,15 +51,17 @@ Enter CUDA Samples Location [ default is /home/사용자 이름 ]:
 엔터를 쳐서 default를 사용한다.
 ```
 
-<strong>설치가 진행되고 끝나면 Summary를 통해 결과를 확인할 수 있다. 우리가 확인해야할 Summary는</strong>
+<strong>설치가 진행되고 끝나면 Summary를 통해 결과를 확인할 수 있다. 
+우리가 확인해야할 Summary는</strong>
 
 ```python
 Driver: Not Selected
 Toolkit: Installed in /usr/local/cuda-8.0
 Samples: Installed in /home/사용자 이름
 ```
-<strong>이런 내용이 나오면 설치가 정상적으로 완료된 것이다.
-이제 PATH variable을 설정해야한다.</strong>
+<strong>이런 내용이 나오면 설치가 정상적으로 완료된 것이다.</strong>
+
+이제 PATH variable을 설정해야한다.
 
 ```python
 export PATH=/usr/local/cuda-8.0/bin${PATH:+:${PATH}}
@@ -68,7 +70,7 @@ source ~/.bashrc
 nvcc --version
 ```
 
-<strong>아래와 같이 출력되면 된다.</strong>
+아래와 같이 출력되면 된다.
 ```python
 nvcc: NVIDIA (R) Cuda compiler driver
 Copyright (c) 2005-2016 NVIDIA Corporation
@@ -76,9 +78,10 @@ Built on Sun_Sep__4_22:14:01_CDT_2016
 Cuda compilation tools, release 8.0, V8.0.44
 ```
 
-<strong>마지막으로 cuDNN 5.1을 설치한다.
+<strong>마지막으로 cuDNN 5.1을 설치한다.</strong>
+
 https://developer.nvidia.com/rdp/cudnn-download 에서 cuDNN v5.1과 CUDA 8.0에 해당하는 버튼을 누르고
-cuDNN v5.1 Library for Linux를 클릭해 다운받는다.</strong>
+cuDNN v5.1 Library for Linux를 클릭해 다운받는다.
 
 ```python
 cd <다운로드 경로>
