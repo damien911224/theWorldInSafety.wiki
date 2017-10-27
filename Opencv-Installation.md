@@ -91,6 +91,9 @@ cmake \
 -D BUILD_NEW_PYTHON_SUPPORT=ON \
 ../
 
+(위에꺼 복사안되면 아래꺼 사용하세요)
+cmake -D CMAKE_BUILD_TYPEcmake=Release -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-3.2.0/modules \ -D WITH_TBB=ON -D WITH_IPP=ON -D WITH_1394=OFF -D WITH_V4L=ON  -D ENABLE_NEON=ON -D WITH_XINE=ON -D WITH_FFMPEG=ON -D WITH_QT=ON -D WITH_OPENGL=ON -D BUILD_WITH_DEBUG_INFO=OFF -D BUILD_DOCS=OFF -D BUILD_TESTS=OFF -D BUILD_PERF_TESTS=OFF -D BUILD_NEW_PYTHON_SUPPORT=ON ../
+
 ```
 <strong>위에서 Configuration이 끝난 후, Python 2.7이 잘 Configuration 되었는지 확인 한다.</strong>
 
